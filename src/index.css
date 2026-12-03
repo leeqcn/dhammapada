@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+:root {
+  --paper-bg: #f7f4ec;
+  --paper-surface: #efeae0;
+  --paper-elevated: #fbf9f4;
+  --paper-border: #e0d8c8;
+  --paper-border-strong: #cfc4b0;
+  --ink: #1f1c18;
+  --ink-secondary: #433d35;
+  --ink-muted: #6e6559;
+  --cinnabar: #a63429;
+  --cinnabar-hover: #8d291f;
+  --cinnabar-wash: rgba(166, 52, 41, 0.1);
+  --bronze: #8a5a2b;
+  --pine: #2f6652;
+  --pine-wash: rgba(47, 102, 82, 0.1);
+}
+
+@layer base {
+  html {
+    background-color: var(--paper-bg);
+    color: var(--ink);
+    font-family: "Plus Jakarta Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--paper-bg);
+    color: var(--ink);
+    min-height: 100vh;
+    background-image: radial-gradient(rgba(138, 90, 43, 0.03) 1px, transparent 0);
+    background-size: 28px 28px;
+  }
+
+  ::selection {
+    background-color: rgba(166, 52, 41, 0.18);
+    color: var(--ink);
+  }
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+}
+
+.font-pali {
+  font-family: "Source Serif 4", "Cormorant Garamond", Georgia, serif;
+}
+
+.font-scripture-zh {
+  font-family: "Noto Serif SC", "Source Serif 4", serif;
+}
+
+.font-mono-num {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle archival scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(110, 101, 89, 0.26);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(110, 101, 89, 0.45);
+}
+
+/* 3D flashcard flip helpers */
+.perspective-1000 {
+  perspective: 1100px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

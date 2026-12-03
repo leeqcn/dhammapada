@@ -1,0 +1,6 @@
+{
+  "name": "法句精读 — Dhammapada Studio",
+  "description": "《法句经》巴利语精读学习平台：全经 26 品 423 偈巴汉英三语对照、SuttaCentral 开源音频朗读、逐词语法解析、SM-2 单词卡片与本地学习进度追踪。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
